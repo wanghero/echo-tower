@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>回声塔 · 等距视错觉解谜</title>
+    <meta name="description" content="第一章 · 回声塔 — 纪念碑谷风格等距视错觉解谜游戏" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%2388b8cc'/><polygon points='32,10 52,32 32,54 12,32' fill='%23f5cb62'/></svg>"
+    />
+    <script type="module" crossorigin src="./assets/index-CqVogB3J.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C5gUhq4U.css">
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game-canvas" aria-label="回声塔：等距视错觉解谜关卡"></canvas>
+
+      <header id="topbar">
+        <div class="title">
+          <span class="chapter">第一章</span>
+          <h1>回声塔</h1>
+        </div>
+        <nav class="actions" aria-label="游戏操作">
+          <button id="btn-hint" type="button" title="提示 (H)">提示</button>
+          <button id="btn-restart" type="button" title="重来 (R)">重来</button>
+          <button id="btn-mute" type="button" title="声音 (M)" aria-pressed="false">声音</button>
+        </nav>
+      </header>
+
+      <div id="objective" role="status">目标：取回星晶，点亮祭坛</div>
+      <div id="toast" role="status" aria-live="polite"></div>
+      <div id="timer" aria-hidden="true">
+        <span id="timer-value">00:00</span>
+      </div>
+      <div id="version-badge" aria-hidden="true"></div>
+
+      <section id="intro" class="card">
+        <p class="eyebrow">第一章 · 浮空回廊</p>
+        <h2>回声塔</h2>
+        <p class="lead">取回星晶，点亮祭坛。</p>
+        <ul class="howto">
+          <li><b>点击路面</b>，让守灯人走过去</li>
+          <li><b>拖动桥臂</b>的把手，让它转过来</li>
+          <li><b>点击闸臂</b>的圆钮，让它摆动</li>
+          <li>有些路看上去相连，就真的相连</li>
+        </ul>
+        <button id="btn-start" type="button" class="primary">开始</button>
+        <p class="keys">H 提示 · R 重来 · M 静音 · Q / E 转桥 · 空格 扳闸</p>
+      </section>
+
+      <section id="win" class="card hidden">
+        <p class="eyebrow">关卡完成</p>
+        <h2>祭坛亮了</h2>
+        <p class="lead" id="win-stats"></p>
+        <button id="btn-again" type="button" class="primary">再玩一次</button>
+      </section>
+    </main>
+  </body>
+</html>
