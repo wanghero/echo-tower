@@ -1,0 +1,20 @@
+{
+  "name": "echo-tower",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "回声塔 · 等距视错觉解谜 (Monument Valley inspired isometric puzzle)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.175.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2"
+  }
+}
